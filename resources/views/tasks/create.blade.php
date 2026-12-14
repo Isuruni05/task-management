@@ -3,7 +3,7 @@
 @section('content')
     <h2>Create New Task</h2>
 
-    <form action="{{ route('task.store') }}" method="POST">
+    <form action="{{ route('tasks.store') }}" method="POST">
         @csrf
         <div class="mb-3">
             <label class="form-label">Title</label>
@@ -16,6 +16,6 @@
         </div>
 
         <button type="submit" class="btn btn-success">Save Task</button>
-        <a href="{{ route('task.index') }}" class="btn btn-secondary">Cancel</a>
+        <a href="{{ route('tasks.index') }}" class="btn btn-secondary">Cancel</a>
     </form>
 @endsection

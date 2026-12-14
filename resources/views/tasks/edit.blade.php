@@ -3,7 +3,7 @@
 @section('content')
     <h2>Edit Task</h2>
 
-    <form action="{{ route('task.update', $task) }}" method="POST">
+    <form action="{{ route('tasks.update', $task) }}" method="POST">
         @csrf
         @method('PUT')
 
@@ -18,6 +18,6 @@
         </div>
 
         <button type="submit" class="btn btn-primary">Update Task</button>
-        <a href="{{ route('task.index') }}" class="btn btn-secondary">Cancel</a>
+        <a href="{{ route('tasks.index') }}" class="btn btn-secondary">Cancel</a>
     </form>
 @endsection
